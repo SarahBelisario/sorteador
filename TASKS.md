@@ -1,7 +1,7 @@
 # Tarefas
 
-- [x] Criar a estrutura do projeto com pastas e arquivos HTML, CSS e JS;
-- [x] Linkar o CSS e o JS no arquivo HTML;
+- [ ] Criar a estrutura do projeto com pastas e arquivos HTML, CSS e JS;
+- [ ] Linkar o CSS e o JS no arquivo HTML;
 - [ ] Adicionar título principal e seção de explicação no HTML;
 - [ ] Criar formulário com campos para quantidade, mínimo, máximo e opção “Não repetir números”;
 - [ ] Adicionar botão “Sortear” e área para exibir mensagens e resultados;
